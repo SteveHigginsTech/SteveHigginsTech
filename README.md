@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi everyone, I'm SteveHigginsTech 🎯
 
-<!--
-**SteveHigginsTech/SteveHigginsTech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android developer · Zig
 
-Here are some ideas to get you started:
+**What are you interested in?**
+Mostly clean code, automation and open source.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Any fun fact?**
+My side projects have side projects.
+
+**Which languages do you speak?**
+Conversational Hebrew.
+
+**What do you do outside of code?**
+Big on coffee brewing. Usually outside when the weather cooperates.
+
+**What do you work with?**
+Swift & iOS, Haskell, C & Linux, TypeScript, React & Node.js, Go.
+
+**What do you do?**
+I'm a Android developer. Just building things. Based in Vancouver, Canada.
